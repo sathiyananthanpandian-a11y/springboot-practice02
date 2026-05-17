@@ -15,7 +15,7 @@ public class HelloController {
 
         int sum = calculate(a, b);
 
-        return "Sum = " + sum;
+        return "New Sum = " + sum;
     }
 
     private int calculate(int x, int y) {
